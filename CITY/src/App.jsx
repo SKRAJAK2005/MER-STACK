@@ -16,14 +16,32 @@ function App() {
     switch (activeView) {
       case 'students':
         return (
+          <div className="mid">
           <section className="view-panel">
-            <h2>Add Student</h2>
-            <p>Use this area to add new student records and placement details.</p>
+            <h2 className="add-student">Add Student</h2>
             <div className="info-card">
               <h3>Student Form</h3>
-              <p>Name, branch, email, and current placement status can be managed here.</p>
+              <form className="student-form" onSubmit={(e) => e.preventDefault()}>
+                <label>Full Name:</label>
+                <input className="info-input" type="text" placeholder="Enter Full Name" required />
+                 
+                <label>Branch:</label>
+                <input className="info-input" type="text" placeholder="Enter Branch" required />
+                 
+                <label>Specialization:</label>
+                <input className="info-input" type="text" placeholder="Enter Specialization" required />
+                 
+                <label>CGPA:</label>
+                <input className="info-input" type="number" placeholder="Enter the Last CGPA" required />
+                 
+                <div className="student-form-actions">
+                  <button className="submit-btn" type="submit">Submit</button>
+                  <button className="reset-btn" type="reset">Reset</button>
+                </div>
+              </form>
             </div>
           </section>
+          </div>
         );
       case 'companies':
         return (
@@ -79,6 +97,7 @@ function App() {
               <Button text="View Companies" onClick={() => setActiveView('companies')} />
               <Button text="Placement Report" onClick={() => setActiveView('placements')} />
               <Button text="Register" onClick={() => setActiveView('register')} />
+              <Button text="Login" onClick={() => setActiveView('login')} />
             </div>
           )}
 

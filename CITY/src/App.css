@@ -86,3 +86,64 @@ body{
     }
 
 }
+.info-card{
+    width:100%;
+    max-width:420px;
+    border-radius:10px;
+    background-color: white;
+    border: 1px solid rgb(158, 187, 187);
+    padding:24px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+    text-align: left;
+    margin-top: 16px;
+}
+
+.info-input {
+    width:100%;
+    padding:10px 12px;
+    margin:6px 0 14px;
+    border:1px solid rgb(158, 187, 187);
+    border-radius:8px;
+    font-size:14px;
+}
+
+.student-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+.mid{
+    display:flex;
+    align-items: center;
+    padding:20px 20px;
+    justify-content: center;
+}
+.submit-btn,
+.reset-btn {
+    height:30px;
+    width:100px;
+    background-color: #0e6af4;
+    color: #020c1c;
+    font-weight:bold;
+    border-radius:10px;
+    justify-content: center;
+    margin-right:20px;
+    margin-top:10px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.submit-btn:hover{
+    background-color: rgb(133, 105, 222);
+    color:white;
+}
+
+.reset-btn:hover{
+     background-color: rgb(133, 105, 222);
+    color:white;
+}
+.content{
+   margin-right:10px;
+}
+.add-student{
+    color:black;
+}
